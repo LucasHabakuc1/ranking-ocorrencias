@@ -9,10 +9,14 @@ O objetivo é achar os veículos com mais faltas, ver o que se repete com eles (
 - Resumo de cada placa, com os produtos que mais aparecem
 - Assistente sem IA, que entende pedidos como "top 5 veículos", "só faltas" ou "placa BFF-1371"
 
-## Como usar
+## Abrir online
+
+https://lucashabakuc1.github.io/ranking-ocorrencias/
+
+## Como usar no computador
 
 1. Baixe em **Code → Download ZIP** e extraia.
-2. Abra o `Ranking_de_Ocorrencias.html` no navegador.
+2. Abra o `index.html` no navegador.
 3. Clique em **Carregar planilha** e escolha a DEVOLUÇÃO.xlsx.
 
 A planilha é lida no próprio navegador e fica guardada só nele. Os dados que aparecem antes de carregar são fictícios.
